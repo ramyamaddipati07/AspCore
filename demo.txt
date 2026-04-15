@@ -1,0 +1,34 @@
+# Sample vulnerable code for BugBot testing
+
+# ❌ Hardcoded credentials
+username = "admin"
+password = "admin123"
+
+# ❌ API key exposed
+API_KEY = "12345-ABCDE-SECRET"
+
+# ❌ Database connection with credentials
+db_connection = "Server=localhost;User=sa;Password=Password@123"
+
+# ❌ Insecure HTTP usage
+url = "http://example.com/api"
+
+# ❌ Weak encryption (example)
+encryption_key = "myweakkey"
+
+# ❌ Logging sensitive data
+print("User login with password:", password)
+
+# ❌ SQL Injection vulnerability
+user_input = input("Enter username: ")
+query = "SELECT * FROM users WHERE name = '" + user_input + "'"
+
+# ❌ Open access configuration
+allow_all = True
+
+# ❌ Debug mode enabled in production
+DEBUG = True
+
+# ❌ No input validation
+email = input("Enter email: ")
+print("Email is:", email)
